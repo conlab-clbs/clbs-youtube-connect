@@ -13,13 +13,20 @@
 
 ## 導入方法
 
+Claude Code に「https://github.com/conlab-clbs/clbs-youtube-connect を ~/.claude/skills/clbs-youtube-connect に入れて」と頼むのが簡単です。自分で行う場合:
+
 ```bash
-git clone https://github.com/conlab-clbs/clbs-youtube-connect.git
 mkdir -p ~/.claude/skills
-cp -r clbs-youtube-connect ~/.claude/skills/
+git clone https://github.com/conlab-clbs/clbs-youtube-connect.git ~/.claude/skills/clbs-youtube-connect
 ```
 
-コピー後、Claude Code を完全再起動（`Cmd+Q` → 再度起動）してください。
+入れたあと、Claude Code を完全に再起動してください。
+
+## バージョン確認
+
+- 手元のバージョン: `~/.claude/skills/clbs-youtube-connect/SKILL.md` の先頭にある `version:`
+- 最新のバージョン: https://raw.githubusercontent.com/conlab-clbs/clbs-youtube-connect/main/SKILL.md の `version:`
+- 手元が古いとき: `git -C ~/.claude/skills/clbs-youtube-connect pull`（以前 `cp -r` でコピーして入れた人は、フォルダを消して上の `git clone` で入れ直す）
 
 ## 初回セットアップの流れ（所要 15〜30分）
 

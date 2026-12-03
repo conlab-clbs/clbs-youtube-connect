@@ -1,5 +1,6 @@
 ---
 name: clbs-youtube-connect
+version: 1.3.0
 description: >-
   自分のYouTubeチャンネルをClaude Codeに接続し、動画アップロード・タイトル/概要欄の編集・
   サムネイル設定・アナリティクス取得（再生数・視聴維持率・登録者増減・トラフィックソース）を
@@ -13,6 +14,8 @@ description: >-
 ---
 
 # clbs-youtube-connect — YouTubeチャンネル接続・運用スキル
+
+> バージョン確認（任意・失敗しても続行）: 作業開始時に `https://raw.githubusercontent.com/conlab-clbs/clbs-youtube-connect/main/SKILL.md` の `version:` と手元の `version:` を比べ、手元が古ければ「更新があります」と一言伝えて `git -C ~/.claude/skills/clbs-youtube-connect pull` を提案する。
 
 自分のYouTubeチャンネルを YouTube Data API v3 + YouTube Analytics API v2 で
 Claude Code に接続し、アップロード・メタデータ編集・サムネ設定・分析を自動化する。
